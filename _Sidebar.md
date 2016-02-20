@@ -10,6 +10,7 @@
 - [WebCoin Constants] (https://github.com/andyfreer/webcoin-dash)
 - [BCoin] (https://github.com/andyfreer/bcoin)
 - [MerchantSample] (https://github.com/snogcel/MerchantSample)
+- [Android IX Wallet] (https://github.com/fulltimegeek/Dash-Wallet)
 
 ### Masternode V13
 - [DashAPI] (https://github.com/snogcel/DashAPI)
