@@ -26,5 +26,9 @@
 - [Electrum Client](https://github.com/evan82/electrum-dash/tree/v13-evo-demo)
 - [Python T2 Server](https://github.com/evan82/dash-2t)
 
+### Live API Endpoints
+- [explorer.dash.org](https://explorer.dash.org/q)
+- [Dash Insight API](http://insight.masternode.io:3000/)
+
 ### Other
 - [Pre-Evo Repositories] (https://dashtalk.org/threads/call-for-devs-software-adoption.2195/)
